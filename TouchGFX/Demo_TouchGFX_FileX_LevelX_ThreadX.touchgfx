@@ -1,0 +1,175 @@
+{
+  "Application": {
+    "Screens": [
+      {
+        "Name": "Home",
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "backgroundImage",
+            "Width": 240,
+            "Height": 320,
+            "RelativeFilename": "__generated\\alternate_theme_images_backgrounds_240x320_lines.png"
+          },
+          {
+            "Type": "ScrollList",
+            "Name": "scrollList",
+            "Y": 20,
+            "Width": 240,
+            "Height": 300,
+            "Snapping": true,
+            "ItemTemplateName": "ScrollListElement",
+            "Easing": "Linear",
+            "EasingOption": "Out",
+            "SwipeAcceleration": 2.0,
+            "DragAcceleration": 1.0
+          },
+          {
+            "Type": "TextArea",
+            "Name": "pathTextArea",
+            "Width": 240,
+            "Height": 20,
+            "TextId": "__SingleUse_PT05",
+            "TextRotation": "0",
+            "Color": {
+              "Green": 204,
+              "Blue": 255
+            },
+            "Wildcard1": {
+              "TextId": "__SingleUse_0FKS",
+              "UseBuffer": true,
+              "BufferSize": 51
+            }
+          }
+        ],
+        "Interactions": [
+          {
+            "InteractionName": "leftButtonPressed",
+            "Trigger": {
+              "Type": "TriggerPhysicalButtonClicked",
+              "ButtonKey": 52
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "leftButtonPressed"
+            }
+          },
+          {
+            "InteractionName": "centerButtonPressed",
+            "Trigger": {
+              "Type": "TriggerPhysicalButtonClicked",
+              "ButtonKey": 53
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "centerButtonPressed"
+            }
+          },
+          {
+            "InteractionName": "upButtonPressed",
+            "Trigger": {
+              "Type": "TriggerPhysicalButtonClicked",
+              "ButtonKey": 56
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "upButtonPressed"
+            }
+          },
+          {
+            "InteractionName": "downButtonPressed",
+            "Trigger": {
+              "Type": "TriggerPhysicalButtonClicked",
+              "ButtonKey": 50
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "downButtonPressed"
+            }
+          }
+        ]
+      }
+    ],
+    "CustomContainerDefinitions": [
+      {
+        "Name": "ScrollListElement",
+        "Width": 240,
+        "Height": 50,
+        "Components": [
+          {
+            "Type": "TextArea",
+            "Name": "textArea",
+            "Y": 15,
+            "Width": 240,
+            "Height": 20,
+            "TextId": "__SingleUse_L358",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 224,
+              "Green": 173,
+              "Blue": 43
+            },
+            "Wildcard1": {
+              "UseBuffer": true,
+              "BufferSize": 20
+            }
+          }
+        ],
+        "Interactions": []
+      }
+    ],
+    "Name": "Demo_TouchGFX_FileX_LevelX_ThreadX",
+    "Resolution": {
+      "Width": 240,
+      "Height": 320
+    },
+    "SelectedColorDepth": 16,
+    "StartupScreenName": "Home",
+    "SelectedStartupLanguage": "GB",
+    "TouchGfxPath": "../Middlewares/ST/touchgfx",
+    "UIPath": ".",
+    "AvailableColorDepths": [
+      16
+    ],
+    "AvailableLCDs": {
+      "16": "LCD16bppSerialFlash"
+    },
+    "AvailableSections": [
+      "ExtFlashSection",
+      "IntFlashSection"
+    ],
+    "AvailableResolutions": [
+      {
+        "Width": 240,
+        "Height": 320
+      }
+    ],
+    "PhysicalButtons": [],
+    "FrameworkFeatures": {
+      "LCD16bppSerialFlash": {
+        "Id": "LCD16bppSerialFlash",
+        "IsEnabled": false
+      }
+    },
+    "GenerateAssetsCommand": "make -f simulator/gcc/Makefile assets -j8",
+    "PostGenerateCommand": "touchgfx update_project --project-file=simulator/msvs/Application.vcxproj",
+    "PostGenerateTargetCommand": "touchgfx update_project",
+    "CompileSimulatorCommand": "make -f simulator/gcc/Makefile -j8",
+    "CompileSimulatorCommandOverride": "make -f simulator/gcc/Makefile -j8 ",
+    "RunSimulatorCommand": "build\\bin\\simulator.exe",
+    "LandscapeSkinX": 0,
+    "LandscapeSkinY": 0,
+    "PortraitSkinX": 0,
+    "PortraitSkinY": 0,
+    "DisplayOrientation": "Portrait",
+    "Family": "STM32U0",
+    "SubFamily": "STM32U0x3",
+    "Toolchain": "CMake",
+    "Platform": "m0+",
+    "ProjectFile": "../Demo_TouchGFX_FileX_LevelX_ThreadX.ioc",
+    "OptionalComponentsRoot": "../Middlewares/ST/touchgfx_components",
+    "OptionalComponents": [],
+    "AdditionalFeatures": []
+  },
+  "Version": "4.26.1"
+}
